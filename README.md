@@ -26,3 +26,6 @@ This guarantees proper operation independent of variations in supply.
 6. Output Stage
 The final stage drives the output node Vo.
 It ensures the op-amp can deliver current to the load.
+🧠 My Learnings
+
+I completed this during my MeitY C2S Internship on VLSI Design at VR Siddhartha Engineering College, and I also had exposure to tools like Cadance Virtuoso.
